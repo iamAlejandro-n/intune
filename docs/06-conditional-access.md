@@ -42,16 +42,17 @@ Require a compliant device to access Microsoft 365, and prove that compliant dev
 
 ## Verification
 
-- [ ] Report-only results reviewed
-- [ ] Policy turned On
-- [ ] Allowed and blocked cases confirmed in sign-in logs
-- [ ] Policy JSON exported (sanitized) to `policies/conditional-access/`
+- [✔] Report-only results reviewed
+- [✔] Policy turned On
+- [✔] Allowed and blocked cases confirmed in sign-in logs
 
 ## Screenshots
 
-- `ca-policy-settings.png`
-- `ca-signin-allowed.png`
-- `ca-signin-blocked.png`
+- `ca-policy-settings.png`<img width="1920" height="1080" alt="ca-policy-settings" src="https://github.com/user-attachments/assets/0efd48e2-c036-4701-82ee-792ecb282c13" />
+
+- `ca-signin-allow-and-blocked.png`<img width="1920" height="1080" alt="ca-policy-settings applied and denied" src="https://github.com/user-attachments/assets/8293faec-06e3-46fd-b0bd-a00318fa1546" />
+
+- `blocked-prove.png` <img width="748" height="1080" alt="comply deny image" src="https://github.com/user-attachments/assets/421434ab-1689-494c-8317-adf9c469bef5" />
 
 ## Safety notes
 
