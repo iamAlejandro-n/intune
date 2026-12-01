@@ -47,8 +47,8 @@ BitLocker is skipped in this lab. See compliance policies.
 
 - `enroll-connect.png`<img width="738" height="400" alt="account login intune" src="https://github.com/user-attachments/assets/d87db925-a657-4e73-a4b0-d4ae909c3232" />
 
-- `post-enrollment-management-<img width="1130" height="710" alt="managed policies" src="https://github.com/user-attachments/assets/5ae91272-c387-4d66-8710-04a5b5ee1b8d" />
-info`
+- `post-enrollment-management- <img width="1130" height="710" alt="managed policies" src="https://github.com/user-attachments/assets/9eeef2cd-c447-489b-bb05-e8a2cf38b125" />
+
 
 - `device-in-intune.png`<img width="291" height="154" alt="intune" src="https://github.com/user-attachments/assets/4b2f62d3-e87b-4b24-aeb0-9f63b20ba2fa" />
 
