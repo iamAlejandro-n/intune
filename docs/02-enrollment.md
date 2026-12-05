@@ -69,7 +69,7 @@ BitLocker is skipped in this lab. See compliance policies.
 
 Use **Retire** in Intune to remove company data, then disconnect under Settings > Accounts > Access work or school. Use **Wipe** only on a VM.
 
-## Notes and issues
+## why its important
 
-- on added device go to accounts in settings and sign in as the pilot user.
-- 
+- Enrollment is what turns a device from an unknown laptop into one the organization can manage and trust. Without it, IT can't apply security settings, push software or remove company data if the device is lost. It's also where identity problems show up. As this lab showed, a device whose Entra identity doesn't match its management record can look healthy while breaking sign-in and management.
+
