@@ -113,8 +113,4 @@ Add sanitized screenshots to `images/`:
 
 - *`mdm-scope.png`*<img width="1920" height="1080" alt="intune scope" src="https://github.com/user-attachments/assets/408cdf6b-984e-484e-ad40-da64715e4023" />
 
-
-
-## Notes and issues
-
-- *(Record anything unexpected.)*
+-
