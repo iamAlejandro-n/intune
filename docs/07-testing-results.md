@@ -17,12 +17,12 @@ Record the outcome of every test case with evidence, so another admin can verify
 
 | ID | Test | Expected | Result | Evidence |
 |----|------|----------|--------|----------|
-| T1 | Enroll device | Appears in Devices > All devices | ✅ | `images/device-in-intune.png` |
-| T2 | Compliance policy applied | Compliant, or a clear failure reason | ✅ | `images/compliance-device-status.png` |
-| T3 | Configuration profile applied | Setting visible, status Succeeded | ✅ | `images/config-profile-status.png` |
-| T4 | Required app deployment | Installs silently | ❌ | `images/app-install-status.png` |
-| T5 | Conditional Access, compliant device | Sign-in succeeds | ✅ | `images/ca-signin-allowed.png` |
-| T6 | Conditional Access, non-compliant device | Sign-in blocked | ✅ | `images/ca-signin-blocked.png` |
+| T1 | Enroll device | Appears in Devices > All devices | ✅ | <img width="805" height="410" alt="config succeeded" src="https://github.com/user-attachments/assets/738bf286-6d53-4121-b3ce-781b19620132" /> |
+| T2 | Compliance policy applied | Compliant, or a clear failure reason | ✅ |<img width="610" height="549" alt="compliance failed" src="https://github.com/user-attachments/assets/dc91fa52-eb39-4a0f-9308-db6745f06cf0" /> <img width="592" height="498" alt="compliance passing-b4-failing" src="https://github.com/user-attachments/assets/eed3a16e-7df1-45cf-a8fd-40a537e36c91" />|
+| T3 | Configuration profile applied | Setting visible, status Succeeded | ✅ |<img width="805" height="410" alt="config succeeded" src="https://github.com/user-attachments/assets/5a739c0a-36be-4920-8936-210173d32c1c" /> <img width="1083" height="499" alt="config defender scan settings 1" src="https://github.com/user-attachments/assets/46faa3a0-fc2e-43c8-9926-5702229d4dc7" />|
+| T4 | Required app deployment | Installs silently | ❌ | <img width="594" height="654" alt="intune app status" src="https://github.com/user-attachments/assets/c1e6a3b2-bc8f-4918-bd80-7bbcea33f16f" /> |
+| T5 | Conditional Access, compliant device | Sign-in succeeds | ✅ | <img width="1920" height="1080" alt="ca-policy-settings applied and denied" src="https://github.com/user-attachments/assets/90311e62-ab07-4955-bd5b-5169bc6b76a5" />|
+| T6 | Conditional Access, non-compliant device | Sign-in blocked | ✅ | <img width="748" height="1080" alt="comply deny image" src="https://github.com/user-attachments/assets/b1c67dbc-027d-402d-805a-94d8b6ff4cc5" /> |
 
 ## Detailed notes per test
 
