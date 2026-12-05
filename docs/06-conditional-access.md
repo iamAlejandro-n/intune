@@ -68,6 +68,6 @@ Require a compliant device to access Microsoft 365, and prove that compliant dev
 | Policy has no effect | Wrong target app or user | Recheck assignments |
 | Locked out | No exclusion | Use the break-glass account |
 
-## Notes and issues
+## why its important
 
-- *(Record anything unexpected.)*
+- Conditional Access is the enforcement point. It links identity to device health, so a user can sign in to company apps only from a compliant device. That protects data when credentials are stolen or a device is unmanaged or unhealthy. In practice, it's rolled out in report-only mode first and with emergency accounts excluded, to avoid locking out real users.
