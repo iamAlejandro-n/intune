@@ -42,19 +42,14 @@ Record the outcome of every test case with evidence, so another admin can verify
 - Issues:the first command attempt failed with "command not recognised" because I typed in Command Prompt instead of PowerShell. The optional Edge, lock screen and update ring profiles were not tested.
 
 ### T4 - App deployment
-- Steps taken:
-- Observed result:
-- Issues:
+- Steps taken: assigned Company Portal as a Microsoft Store app (new), Required, System install behavior, to Intune-Pilot. Synced the device.
+- Observed result: Intune showed "Agent installation failed, error code 0x0, Unknown"
+- Issues: Microsoft's documentation lists Store app (new), Win32 and MSI as not supported on Windows Home. See app deployment for evidence and sources.
 
 ### T5 and T6 - Conditional Access
-- Steps taken:
-- Observed result:
-- Issues:
-
-### T7 - Remote actions
-- Steps taken:
-- Observed result:
-- Issues:
+- Steps taken: created CA-Require-Compliant-Device in Report-only (users Intune-Pilot, admin and break-glass excluded, target Office 365, grant Require device to be marked as compliant). Signed in to office.com as pilot in Edge on the pilot device while compliant, then turned Windows Firewall off, waited for the device to report Not compliant, and signed in again.
+- Observed result: the compliant device signed in successfully. After the firewall was turned off, the device was reported Not compliant and the sign-in failed the policy.
+- Issues: no issues
 
 ## Defects and fixes
 
