@@ -51,12 +51,6 @@ Record the outcome of every test case with evidence, so another admin can verify
 - Observed result: the compliant device signed in successfully. After the firewall was turned off, the device was reported Not compliant and the sign-in failed the policy.
 - Issues: no issues
 
-## Defects and fixes
-
-| Issue | Cause | Fix |
-|-------|-------|-----|
-| | | |
-
 ## Summary
 
 - Tests passed: `<6>` of 7
