@@ -9,9 +9,8 @@ A hands-on Microsoft Intune and Entra ID lab. It covers device enrollment, compl
 - Enrolling a Windows device into Intune
 - Compliance policies (OS version, Defender, firewall). BitLocker is skipped because the test device runs Windows 11 Home.
 - Configuration profiles using the settings catalog
-- App deployment (Microsoft Store and Win32)
+- App deployment (Microsoft Store)
 - Conditional Access that requires a compliant device
-- Exporting and importing policies with PowerShell and Microsoft Graph
 - Documented test cases with results
 
 ## Lab environment
@@ -19,7 +18,7 @@ A hands-on Microsoft Intune and Entra ID lab. It covers device enrollment, compl
 | Item | Value |
 |------|-------|
 | Tenant | Test tenant (`<tenant>.onmicrosoft.com`) |
-| Licenses | Microsoft 365 E3 (Intune Plan 1 + Entra ID P1) *or* Intune trial + EMS trial |
+| Licenses | Microsoft 365 E3 (Intune Plan 1 + Entra ID P1) |
 | Test device | Windows 11 Home, physical device (Entra registered) |
 | Test users | `pilot` and `control` |
 | Test group | `Intune-Pilot` |
@@ -41,9 +40,6 @@ Replace this with a diagram of your own (draw.io or Mermaid) and save it in `doc
 
 ```
 docs/        Step-by-step write-ups (start at 01)
-policies/    Exported, sanitized policy JSON
-scripts/     PowerShell for export/import and app packaging
-.github/     Workflow for JSON linting and secret scanning
 ```
 
 ## Documentation
@@ -78,7 +74,9 @@ See [testing results](docs/07-testing-results.md) for details and screenshots.
 
 ## Lessons learned
 
-- *(Add 3-5 bullets after you finish: what broke, what surprised you, what you would do differently.)*
+- windows home limitations
+- Enrollment establishes trust, compliance measures it, configuration enforces it, apps deliver work tools, and Conditional Access uses these to decide who gets in.
+- intune controlles devices config and apps while entra controlls the identities using those devices
 
 ## Security notes
 
