@@ -76,6 +76,6 @@ Optional: Settings > Accounts > Access work or school > Info > **Create report**
 | `Get-MpPreference` not recognized | Command typed in Command Prompt instead of PowerShell, or Defender is not the active antivirus | Open Windows PowerShell and retry. If it persists, check Windows Security and `Get-Service WinDefend` |
 | Value does not change after sync | Sync not finished, or the setting is blocked on this edition | Wait, sync again, check the per-setting status |
 
-## why this is important
+## why its important
 
 - Configuration profiles apply the same settings to every managed device without anyone touching them. That means consistent security baselines, fewer manual mistakes and a quick way to fix or change a setting across the fleet. Verifying that a setting reached a device, as the Defender profile did, is the same check an admin makes before relying on a policy.
