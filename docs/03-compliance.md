@@ -56,12 +56,8 @@ Start lenient: only require what the device already meets, then tighten.
 | A setting shows Not applicable | Setting not supported on Windows Home | Remove it, or record it as a Home-edition limitation |
 | Everyone noncompliant | Mark-noncompliant action set to immediate | Add a grace period |
 
-## Notes and issues
+## why its important
 
-- i created a compliance policy and add rules
-- add my pilot group and excluded breakglass
-- check if added device complies with rules
-- on my added device remove firewall to break a rule
-- check that it show noncompliant
+- Compliance policies define what a "healthy" device looks like, such as a password, an active firewall and antivirus. They turn security expectations into something measurable that can be checked automatically instead of manualy across hundreds or thousands of devices. The result also feeds access decisions, so a device that drifts out of compliance, like one with its firewall turned off, can be flagged before it becomes a risk.
 
 
